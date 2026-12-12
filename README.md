@@ -12,6 +12,10 @@ Week 3 & 4 : Aisha Atef
 Week 5 : Shahd Mohamed ibrahim
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahd-mohamed-501338410/)
 
+Week 6 : A'laa Ahmed Abo Hassan
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alaa-abo-hassan-594283386/)
+
+
 <div align="center">
   <img src="MCC.png" alt="Project Logo" width="400">
 </div>
