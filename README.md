@@ -16,6 +16,15 @@ Week 6 & 7 : A'laa Ahmed Abo Hassan
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alaa-abo-hassan-594283386/)
 
 
+**Top Contenders 😍**
+
+Yassin Hassan Farag
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yassen-hassan-978229387/)
+
+Radwa Gaber Hekerush
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/radwa-gaber-244190389/)
+
+
 <div align="center">
   <img src="MCC.png" alt="Project Logo" width="400">
 </div>
