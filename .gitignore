@@ -1,0 +1,4 @@
+# Ignore untouched raw original dataset and mentor-only files for week 8
+week8_final_project/data/raw/
+week8_final_project/DATA_GUIDE.md
+week8_final_project/scripts/
