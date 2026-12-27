@@ -16,56 +16,78 @@
   </tr>
 </table>
 
-<h2 align="center">Season MVPs</h2>
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FFB900,100:FFB900&height=48&section=header&text=Season%20MVPs&fontSize=24&fontColor=000000&fontAlignY=50" alt="Season MVPs" />
 
 <table align="center" width="100%">
   <tr>
     <td align="center" valign="top" width="25%">
       <img src="https://img.shields.io/badge/MVP-01-FFB900?style=for-the-badge&labelColor=000000" alt="01" /><br/><br/>
-      <b>A'laa Ahmed<br/>Abo Hassan</b><br/>
-      <sub>W6 &amp; W7 Leader</sub><br/>
-      <img src="./best-project.png" alt="Best Project" width="155" /><br/>
-      <a href="https://www.linkedin.com/in/alaa-abo-hassan-594283386/"><img src="https://img.shields.io/badge/LinkedIn-F25022?style=flat-square&logo=linkedin&logoColor=white&labelColor=000000" alt="in" /></a>
+      <b>A'laa Ahmed<br/>Abo Hassan</b><br/><br/>
+      <img src="https://img.shields.io/badge/WEEK%206%20%26%207-LEADER-FFB900?style=flat-square&labelColor=000000" alt="W6-7" /><br/><br/>
+      🏆 <img src="https://img.shields.io/badge/BEST%20PROJECT-FFB900?style=flat-square" alt="Best Project" />
     </td>
     <td align="center" valign="top" width="25%">
       <img src="https://img.shields.io/badge/MVP-02-FFB900?style=for-the-badge&labelColor=000000" alt="02" /><br/><br/>
-      <b>Radwa Gaber<br/>Hekerush</b><br/>
-      <sub>Top Contender</sub><br/><br/>
-      <a href="https://www.linkedin.com/in/radwa-gaber-244190389/"><img src="https://img.shields.io/badge/LinkedIn-F25022?style=flat-square&logo=linkedin&logoColor=white&labelColor=000000" alt="in" /></a>
+      <b>Radwa Gaber<br/>Hekerush</b><br/><br/>
+      <img src="https://img.shields.io/badge/TOP-CONTENDER-4A141C?style=flat-square&labelColor=000000" alt="Top Contender" />
     </td>
     <td align="center" valign="top" width="25%">
       <img src="https://img.shields.io/badge/MVP-03-FFB900?style=for-the-badge&labelColor=000000" alt="03" /><br/><br/>
-      <b>Mohamed Khaled<br/>Ghanem</b><br/>
-      <sub>W2 Leader</sub><br/><br/>
-      <a href="https://www.linkedin.com/in/mohamedkhaledghanem/"><img src="https://img.shields.io/badge/LinkedIn-F25022?style=flat-square&logo=linkedin&logoColor=white&labelColor=000000" alt="in" /></a>
+      <b>Mohamed Khaled<br/>Ghanem</b><br/><br/>
+      <img src="https://img.shields.io/badge/WEEK%202-LEADER-F25022?style=flat-square&labelColor=000000" alt="W2" />
     </td>
     <td align="center" valign="top" width="25%">
       <img src="https://img.shields.io/badge/MVP-04-FFB900?style=for-the-badge&labelColor=000000" alt="04" /><br/><br/>
-      <b>Yassin Hassan<br/>Farag</b><br/>
-      <sub>Top Contender</sub><br/><br/>
-      <a href="https://www.linkedin.com/in/yassen-hassan-978229387/"><img src="https://img.shields.io/badge/LinkedIn-F25022?style=flat-square&logo=linkedin&logoColor=white&labelColor=000000" alt="in" /></a>
+      <b>Yassin Hassan<br/>Farag</b><br/><br/>
+      <img src="https://img.shields.io/badge/TOP-CONTENDER-4A141C?style=flat-square&labelColor=000000" alt="Top Contender" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="25%">
+      <a href="https://www.linkedin.com/in/alaa-abo-hassan-594283386/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=000000" alt="in" /></a>
+    </td>
+    <td align="center" valign="middle" width="25%">
+      <a href="https://www.linkedin.com/in/radwa-gaber-244190389/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=000000" alt="in" /></a>
+    </td>
+    <td align="center" valign="middle" width="25%">
+      <a href="https://www.linkedin.com/in/mohamedkhaledghanem/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=000000" alt="in" /></a>
+    </td>
+    <td align="center" valign="middle" width="25%">
+      <a href="https://www.linkedin.com/in/yassen-hassan-978229387/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=000000" alt="in" /></a>
     </td>
   </tr>
 </table>
 
-<h2 align="center">Season Honor Wall</h2>
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:C50F1F,100:C50F1F&height=48&section=header&text=Season%20Honor%20Wall&fontSize=24&fontColor=FFFFFF&fontAlignY=50" alt="Season Honor Wall" />
 
 <table align="center" width="100%">
   <tr>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <img src="https://img.shields.io/badge/WEEK%201-LEADER-F25022?style=flat-square&labelColor=000000" alt="W1" /><br/>
-      <b>Mikhaeil Reda Mikhaeil</b><br/>
-      <a href="https://www.linkedin.com/in/mikheil-reda-b6220b2a5/">LinkedIn ↗</a>
+      <b>Mikhaeil Reda Mikhaeil</b>
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <img src="https://img.shields.io/badge/WEEK%203%20%26%204-LEADER-FFB900?style=flat-square&labelColor=000000" alt="W3-4" /><br/>
-      <b>Aisha Atef</b><br/>
-      <a href="https://www.linkedin.com/in/aisha-atef-a76b5034a/">LinkedIn ↗</a>
+      <b>Aisha Atef</b>
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <img src="https://img.shields.io/badge/WEEK%205-LEADER-F25022?style=flat-square&labelColor=000000" alt="W5" /><br/>
-      <b>Shahd Mohamed Ibrahim</b><br/>
-      <a href="https://www.linkedin.com/in/shahd-mohamed-501338410/">LinkedIn ↗</a>
+      <b>Shahd Mohamed Ibrahim</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="33%">
+      <a href="https://www.linkedin.com/in/mikheil-reda-b6220b2a5/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=000000" alt="in" /></a>
+    </td>
+    <td align="center" valign="middle" width="33%">
+      <a href="https://www.linkedin.com/in/aisha-atef-a76b5034a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=000000" alt="in" /></a>
+    </td>
+    <td align="center" valign="middle" width="33%">
+      <a href="https://www.linkedin.com/in/shahd-mohamed-501338410/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=000000" alt="in" /></a>
     </td>
   </tr>
 </table>
