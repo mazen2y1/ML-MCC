@@ -23,8 +23,8 @@
     <td align="center" valign="top" width="25%">
       <img src="https://img.shields.io/badge/MVP-01-FFB900?style=for-the-badge&labelColor=000000" alt="01" /><br/><br/>
       <b>A'laa Ahmed<br/>Abo Hassan</b><br/>
-      <sub>W6 &amp; W7 Leader</sub><br/><br/>
-      <img src="./best-project.svg" alt="Best Project" width="165" /><br/><br/>
+      <sub>W6 &amp; W7 Leader</sub><br/>
+      <img src="./best-project.png" alt="Best Project" width="155" /><br/>
       <a href="https://www.linkedin.com/in/alaa-abo-hassan-594283386/"><img src="https://img.shields.io/badge/LinkedIn-F25022?style=flat-square&logo=linkedin&logoColor=white&labelColor=000000" alt="in" /></a>
     </td>
     <td align="center" valign="top" width="25%">
